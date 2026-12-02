@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#24152e">
+<title>Bhanita.exe — A Very Important Proposal</title>
+<style>
+:root{--ink:#fff7f4;--muted:#d6c1d1;--pink:#ff8fb1;--peach:#ffc49a;--violet:#b99aff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#1d1428;color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(circle at 15% 15%,#633a66 0,transparent 34%),radial-gradient(circle at 85% 80%,#56334f 0,transparent 34%),linear-gradient(145deg,#21172d,#151321);z-index:-2}
+.stars{position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(#fff9 1px,transparent 1px),radial-gradient(#ffb8d4aa 1px,transparent 1px);background-size:73px 73px,119px 119px;background-position:0 0,30px 45px;opacity:.35}
+.wrap{width:min(100% - 32px,680px);margin:0 auto;padding:30px 0 54px}
+.top{display:flex;justify-content:space-between;align-items:center;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d9c3d6}
+.pill{border:1px solid #ffffff2b;border-radius:99px;padding:8px 12px;color:#f5dce9}
+.screen{display:none;min-height:78vh;align-items:center;justify-content:center;text-align:center;flex-direction:column;animation:in .55s ease both}
+.screen.active{display:flex}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.kicker{color:var(--pink);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:700}
+h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(42px,9vw,76px);line-height:1.02;letter-spacing:-2px;margin:20px 0}
+h2{font:400 clamp(30px,6vw,46px)/1.1 Georgia,serif;margin:14px 0 18px}
+p{color:var(--muted);font-size:16px;line-height:1.75;max-width:510px;margin:0 auto 24px}
+.bigemoji{font-size:56px;margin:20px 0 4px;filter:drop-shadow(0 8px 25px #ff8fb155)}
+button{font:600 14px system-ui;border:0;border-radius:14px;padding:15px 22px;cursor:pointer;transition:.2s; color:#28182a;background:linear-gradient(110deg,var(--pink),var(--peach));box-shadow:0 10px 35px #ff8fb126}
+button:hover{transform:translateY(-3px);filter:brightness(1.06)}
+button:active{transform:scale(.98)}
+.secondary{background:#ffffff10;color:#ffeaf2;border:1px solid #ffffff2b;box-shadow:none}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.card{width:100%;text-align:left;padding:22px;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff08);border:1px solid #ffffff20;box-shadow:0 18px 60px #0002;margin:12px 0}
+.card small{color:var(--pink);letter-spacing:2px;text-transform:uppercase;font-weight:700}
+.card p{margin:10px 0 0;max-width:none;font-size:15px}
+.reveal{min-height:150px;display:flex;align-items:center;justify-content:center;text-align:center;font:25px/1.35 Georgia,serif;color:#fff0f4}
+.choice{display:block;width:100%;margin:10px 0;text-align:left;background:#ffffff0d;border:1px solid #ffffff25;color:#fff0f4;box-shadow:none}
+.choice:hover{background:#ffffff19}
+.choice span{color:var(--pink);margin-right:9px}
+.progress{height:3px;background:#ffffff18;border-radius:5px;overflow:hidden;margin:22px 0 0}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--pink),var(--peach));transition:width .4s}
+.footer{font-size:11px;color:#a891aa;text-align:center;margin-top:22px}
+#confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.pop{position:absolute;top:-20px;font-size:22px;animation:fall 3s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:480px){.wrap{padding-top:20px}.screen{min-height:80vh}.card{padding:18px}}
+</style>
+</head>
+<body>
+<div class="stars"></div><div id="confetti"></div>
+<div class="wrap">
+  <div class="top"><span>THE Bhanita PROJECT</span><span class="pill">CLASSIFIED: CUTE</span></div>
+
+  <section class="screen active" id="s0">
+    <div class="bigemoji">🕵🏻‍♂️</div>
+    <div class="kicker">Attention, Bhanita</div>
+    <h1>A very<br>important matter.</h1>
+    <p>I've prepared a tiny presentation. It has absolutely no boring slides, only one very important question at the end.</p>
+    <button onclick="go(1)">Okay, impress me →</button>
+    <div class="footer">Best viewed with a little curiosity.</div>
+  </section>
+
+  <section class="screen" id="s1">
+    <div class="kicker">First things first</div>
+    <h2>Why did you make the shortlist?</h2>
+    <p>Well, Bhanita… I could give you a long speech, but let's keep it honest.</p>
+    <div class="card"><small>Reason no. 01</small><p>Talking to you feels natural. No rehearsed lines, no awkward effort to keep a conversation going.</p></div>
+    <div class="card"><small>Reason no. 02</small><p>I somehow found myself talking to you more often. It wasn't a plan. It just happened.</p></div>
+    <div class="card"><small>Reason no. 03</small><p>Your messages have a habit of making an ordinary day a little less ordinary.</p></div>
+    <div class="card"><small>Reason no. 04</small><p>I'm curious about the person behind the messages. And I'd genuinely like to know you better.</p></div>
+    <button onclick="go(2)">Okay… continue 👀</button>
+  </section>
+
+  <section class="screen" id="s2">
+    <div class="kicker">A quick compatibility check</div>
+    <h2>Choose your ideal first-date vibe.</h2>
+    <p>No wrong answers. This is extremely scientific research. (It is not.)</p>
+    <button class="choice" onclick="pick('coffee')"><span>☕</span> Coffee + conversations that forget the time</button>
+    <button class="choice" onclick="pick('food')"><span>🍟</span> Good food + rating each other's choices</button>
+    <button class="choice" onclick="pick('walk')"><span>🌆</span> A little walk + random stories</button>
+    <button class="choice" onclick="pick('surprise')"><span>🎲</span> Surprise me. Let's see what happens.</button>
+    <div class="progress"><i id="bar"></i></div>
+  </section>
+
+  <section class="screen" id="s3">
+    <div class="bigemoji" id="pickEmoji">✨</div>
+    <div class="kicker">Excellent choice</div>
+    <h2 id="pickTitle">The plan is coming together.</h2>
+    <p id="pickText">One step at a time. No pressure, just a good time.</p>
+    <div class="card"><div class="reveal">One thing is still missing…<br>your yes. 😉</div></div>
+    <button onclick="go(4)">Reveal the actual question →</button>
+  </section>
+
+  <section class="screen" id="s4">
+    <div class="bigemoji">💌</div>
+    <div class="kicker">And now, the important bit</div>
+    <h2>Bhanita, would you like to go on a date with me?</h2>
+    <p>We can start with whatever you picked, have a nice conversation, and see how it goes. No grand expectations. Just two people getting to know each other a little better.</p>
+    <div class="row">
+      <button onclick="answer(true)">Okay, let's go! ✨</button>
+      <button class="secondary" onclick="answer(false)">I need a little time 🌷</button>
+    </div>
+    <div id="response" style="min-height:50px;margin-top:24px;color:#ffc1d6;font:20px/1.5 Georgia,serif"></div>
+    <div class="footer">Whatever your answer, thanks for hearing me out. ♡</div>
+  </section>
+</div>
+<script>
+let selected='';
+function go(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}
+function pick(v){
+ selected=v;
+ const data={
+  coffee:['☕','Coffee it is.','I bring the conversation; you bring your coffee order. Deal?'],
+  food:['🍟','Food date sounds like a plan.','We can debate the best thing on the menu. Friendly competition, obviously.'],
+  walk:['🌆','A little walk, then.','Good conversations and absolutely no pressure to make it a movie scene.'],
+  surprise:['🎲','A surprise date!','I like the adventurous energy. We will figure out the details together.']
+ };
+ document.getElementById('pickEmoji').textContent=data[v][0];
+ document.getElementById('pickTitle').textContent=data[v][1];
+ document.getElementById('pickText').textContent=data[v][2];
+ document.getElementById('bar').style.width='100%';
+ go(3);
+}
+function answer(yes){
+ const el=document.getElementById('response');
+ if(yes){el.textContent='WAIT— let me act cool. (I am absolutely not acting cool.) 😄';celebrate();}
+ else{el.textContent='Of course. Take your time, Bhanita. No pressure at all. 🌷';}
+}
+function celebrate(){
+ const box=document.getElementById('confetti');
+ const symbols=['♡','✦','💗','✨','🌸'];
+ for(let i=0;i<55;i++){
+  const e=document.createElement('span');e.className='pop';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  e.style.left=Math.random()*100+'%';e.style.animationDelay=Math.random()*1.3+'s';
+  box.appendChild(e);setTimeout(()=>e.remove(),4500);
+ }
+}
+</script>
+</body>
+</html>
