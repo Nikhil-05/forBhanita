@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#21172c">
+<title>A thought for Bhanita</title>
+<style>
+:root{--pink:#ff9bb9;--peach:#ffd0ac;--ink:#fff8f5;--muted:#d7c7d7}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(circle at 12% 12%,#623e69 0,transparent 34%),radial-gradient(circle at 90% 90%,#5b354e 0,transparent 35%),linear-gradient(145deg,#21172c,#151321);overflow-x:hidden}
+.wrap{width:min(100% - 32px,680px);margin:auto;padding:24px 0 50px}
+.top{display:flex;justify-content:space-between;align-items:center;color:#ddc8da;font-size:11px;letter-spacing:2px;text-transform:uppercase}
+.tag{border:1px solid #ffffff30;border-radius:30px;padding:8px 12px}
+.screen{display:none;min-height:83vh;align-items:center;justify-content:center;flex-direction:column;text-align:center;animation:enter .5s ease}
+.screen.active{display:flex}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.kicker{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-1px}
+h1{font-size:clamp(42px,9vw,72px);line-height:1.02;margin:18px 0}
+h2{font-size:clamp(30px,6vw,44px);line-height:1.13;margin:14px 0 16px}
+p{font-size:15px;line-height:1.8;color:var(--muted);max-width:540px;margin:0 auto 22px}
+.emoji{font-size:52px;margin:14px 0}
+.panel{width:100%;text-align:left;background:#ffffff0e;border:1px solid #ffffff20;border-radius:20px;padding:20px;margin:10px 0}
+.panel b{color:#ffc0d2;font-size:13px;letter-spacing:.5px}
+.panel p{margin:8px 0 0;font-size:14px}
+button{border:0;border-radius:14px;padding:14px 21px;font:600 14px system-ui;cursor:pointer;color:#29192b;background:linear-gradient(110deg,var(--pink),var(--peach));transition:.2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.secondary{color:#fff0f5;background:#ffffff10;border:1px solid #ffffff30}
+.row{display:flex;gap:11px;justify-content:center;flex-wrap:wrap;margin-top:12px}
+.note{font:italic 13px/1.7 Georgia,serif;color:#c3a9bc;margin-top:20px}
+.options{width:100%;max-width:520px}
+.choice{width:100%;display:block;text-align:left;margin:9px 0;background:#ffffff0d;border:1px solid #ffffff24;color:#fff2f5;box-shadow:none}
+.choice:hover{background:#ffffff18}
+.choice span{color:var(--pink);margin-right:9px}
+#reply{min-height:45px;margin-top:22px;color:#ffc1d6;font:19px/1.5 Georgia,serif}
+.footer{color:#9f8ca6;font-size:11px;margin-top:25px}
+@media(max-width:480px){.wrap{padding-top:18px}.panel{padding:17px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><span>A LITTLE SOMETHING FOR BHANITA</span><span class="tag">No pressure ♡</span></div>
+
+ <section class="screen active" id="s0">
+  <div class="emoji">🌙</div>
+  <div class="kicker">Not a grand speech. Just honesty.</div>
+  <h1>Hey, Bhanita.</h1>
+  <p>There's something I've been thinking about. I don't want to rush you, convince you, or make this feel like a big decision with a deadline.</p>
+  <p>I just want to explain how I see it. Hear me out?</p>
+  <button onclick="go(1)">I'm listening →</button>
+  <div class="footer">A small note, from me to you.</div>
+ </section>
+
+ <section class="screen" id="s1">
+  <div class="kicker">Where I'm coming from</div>
+  <h2>I like what we're building so far.</h2>
+  <div class="panel"><b>It feels easy</b><p>Talking to you feels natural. I don't have to plan every message or force a conversation.</p></div>
+  <div class="panel"><b>I found myself choosing to talk to you</b><p>It wasn't some carefully thought-out plan. I just noticed I was looking forward to our conversations.</p></div>
+  <div class="panel"><b>I'd like to know you beyond the chats</b><p>Not assuming we already know we're perfect for each other. I'm interested enough to find out, together.</p></div>
+  <button onclick="go(2)">Here's what I'm thinking →</button>
+ </section>
+
+ <section class="screen" id="s2">
+  <div class="emoji">🧩</div>
+  <div class="kicker">My perspective</div>
+  <h2>What if we gave this a genuine chance?</h2>
+  <p>Instead of waiting until we're 100% sure we're compatible before trying, what if we take a step towards dating and get to know each other in that space?</p>
+  <div class="panel"><b>Not a bundle of big promises.</b><p>No pressure to figure out the whole future right now. We can keep things simple, communicate honestly, respect each other's pace and boundaries, and let things grow naturally.</p></div>
+  <div class="panel"><b>Not a test you have to pass.</b><p>Just a mutual chance to understand how we are together — what feels right, what doesn't, and whether our expectations match.</p></div>
+  <button onclick="go(3)">And what about the future? →</button>
+ </section>
+
+ <section class="screen" id="s3">
+  <div class="emoji">🗓️</div>
+  <div class="kicker">A thought, not a deadline</div>
+  <h2>Let's check in after 3–4 months.</h2>
+  <p>If we both choose to give this a try, we could take that time to genuinely get to know each other while dating — without pretending we already have every answer.</p>
+  <div class="panel"><b>Then, let's have an honest conversation.</b><p>Are we compatible? Are we happy with how this is going? Do we want to take the next step, continue at the same pace, or decide this isn't right for us?</p></div>
+  <p>That check-in wouldn't mean either of us owes the other a commitment. It would just give us a chance to be clear and fair with each other.</p>
+  <button onclick="go(4)">So here's my question… →</button>
+ </section>
+
+ <section class="screen" id="s4">
+  <div class="emoji">💌</div>
+  <div class="kicker">Your turn, Bhanita</div>
+  <h2>Would you be open to giving us a chance?</h2>
+  <p>I'm asking if you'd be comfortable starting to date, taking it one step at a time, and seeing where this goes — with honesty, space, and no unnecessary pressure.</p>
+  <div class="options">
+   <button class="choice" onclick="answer('yes')"><span>♡</span> Yes, I'm open to giving this a chance.</button>
+   <button class="choice" onclick="answer('time')"><span>☁</span> I like the thought, but I still need some time.</button>
+   <button class="choice" onclick="answer('talk')"><span>✦</span> I'd rather talk about it together first.</button>
+   <button class="choice" onclick="answer('no')"><span>🌷</span> I don't think I'm there, and I want to be honest.</button>
+  </div>
+  <div id="reply" aria-live="polite"></div>
+  <div class="note">Whatever your answer is, I'd rather have your honest one. You don't have to say yes just because I made a whole website. 😅</div>
+ </section>
+</div>
+<script>
+function go(n){
+ document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+ document.getElementById('s'+n).classList.add('active');
+ window.scrollTo({top:0,behavior:'smooth'});
+}
+function answer(v){
+ const messages={
+  yes:"That makes me genuinely happy. Let's take it one step at a time. ♡",
+  time:"That's okay, Bhanita. I respect that. Take the time you need — no countdown, no pressure. 🌷",
+  talk:"I'd like that. Let's talk openly and figure out what feels comfortable for both of us. ✨",
+  no:"Thank you for being honest with me. I respect your answer, genuinely. 🤍"
+ };
+ document.getElementById('reply').textContent=messages[v];
+}
+</script>
+</body>
+</html>
